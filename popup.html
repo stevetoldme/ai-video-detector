@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>AI Video Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="header-icon">🤖</div>
+    <div class="header-text">
+      <h1>AI Video Detector</h1>
+      <p>Analyze videos for AI generation</p>
+    </div>
+  </div>
+  
+  <div class="content">
+    <div class="status-card" id="status-card">
+      <div class="status-icon">ℹ️</div>
+      <p id="status-text">Navigate to a video page</p>
+    </div>
+    
+    <button class="btn btn-primary" id="analyze-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+        <circle cx="12" cy="12" r="3"></circle>
+      </svg>
+      Analyze Current Video
+    </button>
+    
+    <div class="quick-actions">
+      <button class="btn btn-secondary" id="history-btn">
+        📊 View History
+      </button>
+      <button class="btn btn-secondary" id="settings-btn">
+        ⚙️ Settings
+      </button>
+    </div>
+
+    <div class="stats" id="stats-section">
+      <h3>Quick Stats</h3>
+      <div class="stat-grid">
+        <div class="stat-item">
+          <div class="stat-value" id="total-analyzed">0</div>
+          <div class="stat-label">Analyzed</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" id="ai-detected">0</div>
+          <div class="stat-label">AI Detected</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="history" id="history-section" style="display: none;">
+      <div class="section-header">
+        <h3>Recent Analyses</h3>
+        <button class="btn-icon" id="clear-history" title="Clear History">🗑️</button>
+      </div>
+      <div id="history-list"></div>
+    </div>
+
+    <div class="supported-platforms">
+      <h4>Supported Platforms:</h4>
+      <div class="platform-badges">
+        <span class="platform-badge">YouTube</span>
+        <span class="platform-badge">TikTok</span>
+        <span class="platform-badge">Instagram</span>
+        <span class="platform-badge">Facebook</span>
+        <span class="platform-badge">Twitter/X</span>
+      </div>
+    </div>
+
+    <div class="keyboard-shortcuts">
+      <h4>Keyboard Shortcuts:</h4>
+      <div class="shortcut-list">
+        <div class="shortcut-item">
+          <kbd>Ctrl+Shift+A</kbd>
+          <span>Analyze video</span>
+        </div>
+        <div class="shortcut-item">
+          <kbd>Ctrl+Shift+B</kbd>
+          <span>Toggle badge</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
